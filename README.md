@@ -198,3 +198,7 @@ WHERE p.price > 50
 pip install -r requirements-dev.txt
 python -m pytest
 ```
+
+## Licencia
+
+[MIT](LICENSE)

@@ -1,0 +1,7 @@
+.env
+.venv/
+.sixth/
+.vscode/
+.claude/
+__pycache__/
+.pytest_cache/

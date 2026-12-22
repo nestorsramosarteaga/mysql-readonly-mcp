@@ -1,0 +1,4 @@
+mcp
+aiomysql
+pydantic
+python-dotenv

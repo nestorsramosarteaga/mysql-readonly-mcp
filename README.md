@@ -25,8 +25,8 @@ El servidor expone 3 herramientas:
 ### Paso 1: Clonar y configurar dependencias
 
 ```bash
-git clone <repositorio> MCP-Mysql-Gral
-cd MCP-Mysql-Gral
+git clone https://github.com/nestorsramosarteaga/mysql-readonly-mcp.git
+cd mysql-readonly-mcp
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -80,7 +80,7 @@ opencode mcp add mysql \
   --env MYSQL_USER=mcp_readonly \
   --env MYSQL_PASSWORD=yourpassword \
   --env MYSQL_POOL_SIZE=5 \
-  -- /ruta/al/MCP-Mysql-Gral/.venv/bin/python /ruta/al/MCP-Mysql-Gral/server.py
+  -- /ruta/al/mysql-readonly-mcp/.venv/bin/python /ruta/al/mysql-readonly-mcp/server.py
 ```
 
 Verificar conexión:
@@ -97,8 +97,8 @@ Editar `~/.config/Code/User/mcp.json`:
 {
   "servers": {
     "mysql": {
-      "command": "/ruta/al/MCP-Mysql-Gral/.venv/bin/python",
-      "args": ["/ruta/al/MCP-Mysql-Gral/server.py"],
+      "command": "/ruta/al/mysql-readonly-mcp/.venv/bin/python",
+      "args": ["/ruta/al/mysql-readonly-mcp/server.py"],
       "env": {
         "MYSQL_HOST": "localhost",
         "MYSQL_PORT": "3306",
@@ -121,8 +121,8 @@ Editar `~/.claude.json`:
   "mcpServers": {
     "mysql": {
       "type": "stdio",
-      "command": "/ruta/al/MCP-Mysql-Gral/.venv/bin/python",
-      "args": ["/ruta/al/MCP-Mysql-Gral/server.py"],
+      "command": "/ruta/al/mysql-readonly-mcp/.venv/bin/python",
+      "args": ["/ruta/al/mysql-readonly-mcp/server.py"],
       "env": {
         "MCP_SERVER_NAME": "mysql",
         "MYSQL_HOST": "localhost",
@@ -145,8 +145,8 @@ Editar `~/.cursor/mcp.json`:
 {
   "mcpServers": {
     "mysql": {
-      "command": "/ruta/al/MCP-Mysql-Gral/.venv/bin/python",
-      "args": ["/ruta/al/MCP-Mysql-Gral/server.py"],
+      "command": "/ruta/al/mysql-readonly-mcp/.venv/bin/python",
+      "args": ["/ruta/al/mysql-readonly-mcp/server.py"],
       "env": {
         "MYSQL_HOST": "localhost",
         "MYSQL_PORT": "3306",
